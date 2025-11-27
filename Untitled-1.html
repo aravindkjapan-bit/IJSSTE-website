@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IJSSTE Hokkaido Symposium 2025
+</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html,body { height: 100%; font-family: "Segoe UI", Roboto, Arial, sans-serif; }
+
+    /* ---------- Hero background image ---------- */
+    .hero {
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+
+      background-image: url('images/background.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: #2b4a6f;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+
+    .hero-content { position: relative; padding: 40px; max-width: 1100px; }
+
+    h1 { font-size: 2.4rem; margin-bottom: 8px; }
+    p.lead { font-size: 1.05rem; opacity: 0.95; }
+
+    .container { max-width: 1100px; margin: 28px auto; padding: 0 20px; }
+    .card {
+      background: #fff;
+      color: #111;
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 6px 18px rgba(10,20,30,0.08);
+      margin-top: 18px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 20px;
+      background: rgba(255,255,255,0.03);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(4px);
+    }
+
+    nav .left-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav .logo {
+      height: 40px;
+    }
+
+    nav .brand {
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1.1rem;
+    }
+
+    nav a {
+      color: rgba(255,255,255,0.9);
+      text-decoration: none;
+      margin-left: 12px;
+      font-size: .95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px 10px;
+      color: #666;
+      font-size: .95rem;
+      margin-top: 28px;
+    }
+
+    /* ---------- Co-organizer logos ---------- */
+    .co-logos {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 40px 0 20px;
+      align-items: center;
+    }
+
+    .co-logos img {
+      height: 60px;
+      object-fit: contain;
+    }
+
+    @media (max-width:600px) {
+      h1 { font-size: 1.6rem; }
+      .hero { min-height: 45vh; }
+      .co-logos img { height: 40px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation with Logo -->
+  <nav>
+    <div class="left-group">
+      <img src="images/logo.png" alt="Conference Logo" class="logo">
+      <a class="brand" href="#">IJSSTE Hokkaido Symposium 2025</a>
+    </div>
+
+    <div>
+      <a href="#about">About</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#venue">Venue</a>
+      <a href="#register">Register</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+<header class="hero">
+  <div class="hero-content">
+    
+    <h1 class="main-title">
+      IJSSTE Hokkaido Symposium 2025<br>
+      <span class="on-line">on</span><br>
+      AI and Experiment: Shaping the Next Generation of Molecular and Materials Design
+    </h1>
+
+    <p class="lead">January 23rd (Friday), 2026, 9:00-18:00  — ICReDD Hall, ICReDD building 4F · Hokkaido University</p>
+  </div>
+</header>
+
+
+  <main class="container">
+
+    <!-- About -->
+    <section id="about" class="card">
+      <h2>About the Conference</h2>
+      <p style="margin-top:8px;">
+        A focused meeting on AI-driven materials discovery, experiments, and imaging technologies.
+      </p>
+    </section>
+
+    <!-- Speakers (Coming Soon) -->
+    <section id="speakers" class="card">
+      <h2>Speakers</h2>
+      <p style="margin-top:12px; font-size:1rem; opacity:0.8;">
+        Coming Soon
+      </p>
+    </section>
+
+    <!-- Venue -->
+    <section id="venue" class="card">
+      <h2>Venue & Contact</h2>
+      <p style="margin-top:8px;">
+        ICReDD Hall, ICReDD building 4F, Hokkaido University . For inquiries: 
+        <a href="mailto:info@conf2025.example">info@conf2025.example</a>
+      </p>
+    </section>
+
+    <!-- Registration -->
+    <section id="register" class="card">
+      <h2>Registration</h2>
+      <p style="margin-top:8px;">
+        Opening Soon
+      </p>
+    </section>
+
+    <!-- Co-organizer Logos -->
+    <div class="co-logos">
+      <img src="images/co1.jpg" alt="Co-organizer 1">
+      <img src="images/co2.png" alt="Co-organizer 2">
+      <img src="images/co3.png" alt="Co-organizer 3">
+    </div>
+
+  </main>
+
+  <footer>
+    © IJSSTE Hokkaido Symposium 2025 · All rights reserved
+  </footer>
+
+</body>
+</html>
